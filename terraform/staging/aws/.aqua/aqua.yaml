@@ -1,0 +1,11 @@
+---
+# aqua - Declarative CLI Version Manager
+# https://aquaproj.github.io/
+checksum:
+  enabled: true
+  require_checksum: false
+registries:
+- type: standard
+  ref: v4.276.1
+packages:
+- name: hashicorp/terraform@v1.12.2

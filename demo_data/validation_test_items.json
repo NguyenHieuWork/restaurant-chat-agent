@@ -1,0 +1,530 @@
+[
+  {
+    "_id": "test-item-001",
+    "brand_item_id": "test-brand-001",
+    "can_serve_alone": true,
+    "created_at": "2025-01-25T09:00:00.000Z",
+    "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+    "delivery_store_option_group_sort_objects": [{"id": "test-option-group-001", "sort_index": 0}],
+    "description": "必須オプショングループがある商品のテスト用",
+    "image_url": null,
+    "memo": "バリデーションテスト用",
+    "sales_end_at": null,
+    "sales_start_at": null,
+    "sales_state": "AVAILABLE",
+    "takeout": {
+      "price": 1000,
+      "tax_rate": 8,
+      "pos_code": "TEST001",
+      "pos_code_case_option_group_item": "TEST001"
+    },
+    "title": {
+      "translation": {
+        "ja": "テストバーガー（トッピング必須）"
+      }
+    },
+    "updated_at": "2025-01-25T09:00:00.000Z",
+    "order_method": "TAKE_OUT",
+    "is_auth_required": false,
+    "relative_sales_end_at": 0,
+    "relative_sales_start_at": 0,
+    "sales_period_type": "NONE",
+    "temporary_sold_out_at": null,
+    "limit_of_purchase": null
+  },
+  {
+    "_id": "test-item-002",
+    "brand_item_id": "test-brand-002",
+    "can_serve_alone": false,
+    "created_at": "2025-01-25T09:00:00.000Z",
+    "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+    "delivery_store_option_group_sort_objects": [],
+    "description": "単品提供不可の商品（オプション専用）",
+    "image_url": null,
+    "memo": "バリデーションテスト用",
+    "sales_end_at": null,
+    "sales_start_at": null,
+    "sales_state": "AVAILABLE",
+    "takeout": {
+      "price": 200,
+      "tax_rate": 8,
+      "pos_code": "TEST002",
+      "pos_code_case_option_group_item": "TEST002"
+    },
+    "title": {
+      "translation": {
+        "ja": "エクストラチーズ（単品不可）"
+      }
+    },
+    "updated_at": "2025-01-25T09:00:00.000Z",
+    "order_method": "TAKE_OUT",
+    "is_auth_required": false,
+    "relative_sales_end_at": 0,
+    "relative_sales_start_at": 0,
+    "sales_period_type": "NONE",
+    "temporary_sold_out_at": null,
+    "limit_of_purchase": null
+  },
+  {
+    "_id": "test-item-003",
+    "brand_item_id": "test-brand-003",
+    "can_serve_alone": true,
+    "created_at": "2025-01-25T09:00:00.000Z",
+    "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+    "delivery_store_option_group_sort_objects": [],
+    "description": "販売終了した商品",
+    "image_url": null,
+    "memo": "バリデーションテスト用",
+    "sales_end_at": "202501240000",
+    "sales_start_at": "202501010000",
+    "sales_state": "AVAILABLE",
+    "takeout": {
+      "price": 800,
+      "tax_rate": 8,
+      "pos_code": "TEST003",
+      "pos_code_case_option_group_item": "TEST003"
+    },
+    "title": {
+      "translation": {
+        "ja": "期間限定バーガー（販売終了）"
+      }
+    },
+    "updated_at": "2025-01-25T09:00:00.000Z",
+    "order_method": "TAKE_OUT",
+    "is_auth_required": false,
+    "relative_sales_end_at": 0,
+    "relative_sales_start_at": 0,
+    "sales_period_type": "ABSOLUTE",
+    "temporary_sold_out_at": null,
+    "limit_of_purchase": null
+  },
+  {
+    "_id": "test-item-004",
+    "brand_item_id": "test-brand-004",
+    "can_serve_alone": true,
+    "created_at": "2025-01-25T09:00:00.000Z",
+    "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+    "delivery_store_option_group_sort_objects": [],
+    "description": "販売停止中の商品",
+    "image_url": null,
+    "memo": "バリデーションテスト用",
+    "sales_end_at": null,
+    "sales_start_at": null,
+    "sales_state": "SOLD_OUT",
+    "takeout": {
+      "price": 1200,
+      "tax_rate": 8,
+      "pos_code": "TEST004",
+      "pos_code_case_option_group_item": "TEST004"
+    },
+    "title": {
+      "translation": {
+        "ja": "品切れチキンバーガー"
+      }
+    },
+    "updated_at": "2025-01-25T09:00:00.000Z",
+    "order_method": "TAKE_OUT",
+    "is_auth_required": false,
+    "relative_sales_end_at": 0,
+    "relative_sales_start_at": 0,
+    "sales_period_type": "NONE",
+    "temporary_sold_out_at": null,
+    "limit_of_purchase": null
+  },
+  {
+    "_id": "test-item-005",
+    "brand_item_id": "test-brand-005",
+    "can_serve_alone": true,
+    "created_at": "2025-01-25T09:00:00.000Z",
+    "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+    "delivery_store_option_group_sort_objects": [],
+    "description": "購入数制限がある商品",
+    "image_url": null,
+    "memo": "バリデーションテスト用",
+    "sales_end_at": null,
+    "sales_start_at": null,
+    "sales_state": "AVAILABLE",
+    "takeout": {
+      "price": 2000,
+      "tax_rate": 8,
+      "pos_code": "TEST005",
+      "pos_code_case_option_group_item": "TEST005"
+    },
+    "title": {
+      "translation": {
+        "ja": "限定プレミアムバーガー（1人2個まで）"
+      }
+    },
+    "updated_at": "2025-01-25T09:00:00.000Z",
+    "order_method": "TAKE_OUT",
+    "is_auth_required": false,
+    "relative_sales_end_at": 0,
+    "relative_sales_start_at": 0,
+    "sales_period_type": "NONE",
+    "temporary_sold_out_at": null,
+    "limit_of_purchase": 2
+  },
+  {
+    "_id": "test-item-006",
+    "brand_item_id": "test-brand-006",
+    "can_serve_alone": true,
+    "created_at": "2025-01-25T09:00:00.000Z",
+    "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+    "delivery_store_option_group_sort_objects": [],
+    "description": "イートイン専用商品",
+    "image_url": null,
+    "memo": "バリデーションテスト用",
+    "sales_end_at": null,
+    "sales_start_at": null,
+    "sales_state": "AVAILABLE",
+    "takeout": {
+      "price": 900,
+      "tax_rate": 10,
+      "pos_code": "TEST006",
+      "pos_code_case_option_group_item": "TEST006"
+    },
+    "title": {
+      "translation": {
+        "ja": "イートイン限定パスタ"
+      }
+    },
+    "updated_at": "2025-01-25T09:00:00.000Z",
+    "order_method": "EAT_IN",
+    "is_auth_required": false,
+    "relative_sales_end_at": 0,
+    "relative_sales_start_at": 0,
+    "sales_period_type": "NONE",
+    "temporary_sold_out_at": null,
+    "limit_of_purchase": null
+  },
+  {
+    "_id": "test-item-007",
+    "brand_item_id": "test-brand-007",
+    "can_serve_alone": true,
+    "created_at": "2025-01-25T09:00:00.000Z",
+    "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+    "delivery_store_option_group_sort_objects": [{"id": "test-option-group-002", "sort_index": 0}],
+    "description": "オプショングループの最大選択数制限テスト用",
+    "image_url": null,
+    "memo": "バリデーションテスト用",
+    "sales_end_at": null,
+    "sales_start_at": null,
+    "sales_state": "AVAILABLE",
+    "takeout": {
+      "price": 500,
+      "tax_rate": 8,
+      "pos_code": "TEST007",
+      "pos_code_case_option_group_item": "TEST007"
+    },
+    "title": {
+      "translation": {
+        "ja": "カスタムサラダ"
+      }
+    },
+    "updated_at": "2025-01-25T09:00:00.000Z",
+    "order_method": "TAKE_OUT",
+    "is_auth_required": false,
+    "relative_sales_end_at": 0,
+    "relative_sales_start_at": 0,
+    "sales_period_type": "NONE",
+    "temporary_sold_out_at": null,
+    "limit_of_purchase": null
+  },
+  {
+    "_id": "test-item-008",
+    "brand_item_id": "test-brand-008",
+    "can_serve_alone": true,
+    "created_at": "2025-01-25T09:00:00.000Z",
+    "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+    "delivery_store_option_group_sort_objects": [],
+    "description": "販売前の商品",
+    "image_url": null,
+    "memo": "バリデーションテスト用",
+    "sales_end_at": null,
+    "sales_start_at": "202507010000",
+    "sales_state": "AVAILABLE",
+    "takeout": {
+      "price": 1500,
+      "tax_rate": 8,
+      "pos_code": "TEST008",
+      "pos_code_case_option_group_item": "TEST008"
+    },
+    "title": {
+      "translation": {
+        "ja": "新商品バーガー（7月1日発売）"
+      }
+    },
+    "updated_at": "2025-01-25T09:00:00.000Z",
+    "order_method": "TAKE_OUT",
+    "is_auth_required": false,
+    "relative_sales_end_at": 0,
+    "relative_sales_start_at": 0,
+    "sales_period_type": "ABSOLUTE",
+    "temporary_sold_out_at": null,
+    "limit_of_purchase": null
+  },
+  {
+    "_id": "test-option-item-001",
+    "brand_item_id": "test-option-brand-001",
+    "can_serve_alone": false,
+    "created_at": "2025-01-25T09:00:00.000Z",
+    "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+    "delivery_store_option_group_sort_objects": [],
+    "description": "トッピング用チーズ",
+    "image_url": null,
+    "memo": "バリデーションテスト用",
+    "sales_end_at": null,
+    "sales_start_at": null,
+    "sales_state": "AVAILABLE",
+    "takeout": {
+      "price": 100,
+      "tax_rate": 8,
+      "pos_code": "TESTOPT001",
+      "pos_code_case_option_group_item": "TESTOPT001"
+    },
+    "title": {
+      "translation": {
+        "ja": "チェダーチーズ"
+      }
+    },
+    "updated_at": "2025-01-25T09:00:00.000Z",
+    "order_method": "TAKE_OUT",
+    "is_auth_required": false,
+    "relative_sales_end_at": 0,
+    "relative_sales_start_at": 0,
+    "sales_period_type": "NONE",
+    "temporary_sold_out_at": null,
+    "limit_of_purchase": null
+  },
+  {
+    "_id": "test-option-item-002",
+    "brand_item_id": "test-option-brand-002",
+    "can_serve_alone": false,
+    "created_at": "2025-01-25T09:00:00.000Z",
+    "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+    "delivery_store_option_group_sort_objects": [],
+    "description": "トッピング用ベーコン",
+    "image_url": null,
+    "memo": "バリデーションテスト用",
+    "sales_end_at": null,
+    "sales_start_at": null,
+    "sales_state": "AVAILABLE",
+    "takeout": {
+      "price": 150,
+      "tax_rate": 8,
+      "pos_code": "TESTOPT002",
+      "pos_code_case_option_group_item": "TESTOPT002"
+    },
+    "title": {
+      "translation": {
+        "ja": "クリスピーベーコン"
+      }
+    },
+    "updated_at": "2025-01-25T09:00:00.000Z",
+    "order_method": "TAKE_OUT",
+    "is_auth_required": false,
+    "relative_sales_end_at": 0,
+    "relative_sales_start_at": 0,
+    "sales_period_type": "NONE",
+    "temporary_sold_out_at": null,
+    "limit_of_purchase": null
+  },
+  {
+    "_id": "test-salad-item-001",
+    "brand_item_id": "test-salad-brand-001",
+    "can_serve_alone": false,
+    "created_at": "2025-01-25T09:00:00.000Z",
+    "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+    "delivery_store_option_group_sort_objects": [],
+    "description": "サラダトッピング",
+    "image_url": null,
+    "memo": "バリデーションテスト用",
+    "sales_end_at": null,
+    "sales_start_at": null,
+    "sales_state": "AVAILABLE",
+    "takeout": {
+      "price": 50,
+      "tax_rate": 8,
+      "pos_code": "TESTSAL001",
+      "pos_code_case_option_group_item": "TESTSAL001"
+    },
+    "title": {
+      "translation": {
+        "ja": "トマト"
+      }
+    },
+    "updated_at": "2025-01-25T09:00:00.000Z",
+    "order_method": "TAKE_OUT",
+    "is_auth_required": false,
+    "relative_sales_end_at": 0,
+    "relative_sales_start_at": 0,
+    "sales_period_type": "NONE",
+    "temporary_sold_out_at": null,
+    "limit_of_purchase": null
+  },
+  {
+    "_id": "test-salad-item-002",
+    "brand_item_id": "test-salad-brand-002",
+    "can_serve_alone": false,
+    "created_at": "2025-01-25T09:00:00.000Z",
+    "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+    "delivery_store_option_group_sort_objects": [],
+    "description": "サラダトッピング",
+    "image_url": null,
+    "memo": "バリデーションテスト用",
+    "sales_end_at": null,
+    "sales_start_at": null,
+    "sales_state": "AVAILABLE",
+    "takeout": {
+      "price": 50,
+      "tax_rate": 8,
+      "pos_code": "TESTSAL002",
+      "pos_code_case_option_group_item": "TESTSAL002"
+    },
+    "title": {
+      "translation": {
+        "ja": "コーン"
+      }
+    },
+    "updated_at": "2025-01-25T09:00:00.000Z",
+    "order_method": "TAKE_OUT",
+    "is_auth_required": false,
+    "relative_sales_end_at": 0,
+    "relative_sales_start_at": 0,
+    "sales_period_type": "NONE",
+    "temporary_sold_out_at": null,
+    "limit_of_purchase": null
+  },
+  {
+    "_id": "test-salad-item-003",
+    "brand_item_id": "test-salad-brand-003",
+    "can_serve_alone": false,
+    "created_at": "2025-01-25T09:00:00.000Z",
+    "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+    "delivery_store_option_group_sort_objects": [],
+    "description": "サラダトッピング",
+    "image_url": null,
+    "memo": "バリデーションテスト用",
+    "sales_end_at": null,
+    "sales_start_at": null,
+    "sales_state": "AVAILABLE",
+    "takeout": {
+      "price": 80,
+      "tax_rate": 8,
+      "pos_code": "TESTSAL003",
+      "pos_code_case_option_group_item": "TESTSAL003"
+    },
+    "title": {
+      "translation": {
+        "ja": "アボカド"
+      }
+    },
+    "updated_at": "2025-01-25T09:00:00.000Z",
+    "order_method": "TAKE_OUT",
+    "is_auth_required": false,
+    "relative_sales_end_at": 0,
+    "relative_sales_start_at": 0,
+    "sales_period_type": "NONE",
+    "temporary_sold_out_at": null,
+    "limit_of_purchase": null
+  },
+  {
+    "_id": "test-item-009",
+    "brand_item_id": "test-brand-009",
+    "can_serve_alone": true,
+    "created_at": "2025-01-25T09:00:00.000Z",
+    "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+    "delivery_store_option_group_sort_objects": [],
+    "description": "相対期間テスト用（今日から3日後まで）",
+    "image_url": null,
+    "memo": "相対販売期間テスト用",
+    "sales_end_at": null,
+    "sales_start_at": null,
+    "sales_state": "AVAILABLE",
+    "takeout": {
+      "price": 1100,
+      "tax_rate": 8,
+      "pos_code": "TEST009",
+      "pos_code_case_option_group_item": "TEST009"
+    },
+    "title": {
+      "translation": {
+        "ja": "期間限定フィッシュバーガー（今日から3日間）"
+      }
+    },
+    "updated_at": "2025-01-25T09:00:00.000Z",
+    "order_method": "TAKE_OUT",
+    "is_auth_required": false,
+    "relative_sales_end_at": 3,
+    "relative_sales_start_at": 0,
+    "sales_period_type": "RELATIVE",
+    "temporary_sold_out_at": null,
+    "limit_of_purchase": null
+  },
+  {
+    "_id": "test-item-010",
+    "brand_item_id": "test-brand-010",
+    "can_serve_alone": true,
+    "created_at": "2025-01-25T09:00:00.000Z",
+    "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+    "delivery_store_option_group_sort_objects": [],
+    "description": "相対期間テスト用（明日から5日後まで）",
+    "image_url": null,
+    "memo": "相対販売期間テスト用",
+    "sales_end_at": null,
+    "sales_start_at": null,
+    "sales_state": "AVAILABLE",
+    "takeout": {
+      "price": 1300,
+      "tax_rate": 8,
+      "pos_code": "TEST010",
+      "pos_code_case_option_group_item": "TEST010"
+    },
+    "title": {
+      "translation": {
+        "ja": "予約限定チーズバーガー（明日から販売）"
+      }
+    },
+    "updated_at": "2025-01-25T09:00:00.000Z",
+    "order_method": "TAKE_OUT",
+    "is_auth_required": false,
+    "relative_sales_end_at": 5,
+    "relative_sales_start_at": 1,
+    "sales_period_type": "RELATIVE",
+    "temporary_sold_out_at": null,
+    "limit_of_purchase": null
+  },
+  {
+    "_id": "test-item-011",
+    "brand_item_id": "test-brand-011",
+    "can_serve_alone": true,
+    "created_at": "2025-01-25T09:00:00.000Z",
+    "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+    "delivery_store_option_group_sort_objects": [],
+    "description": "相対期間テスト用（販売終了済み）",
+    "image_url": null,
+    "memo": "相対販売期間テスト用",
+    "sales_end_at": null,
+    "sales_start_at": null,
+    "sales_state": "AVAILABLE",
+    "takeout": {
+      "price": 950,
+      "tax_rate": 8,
+      "pos_code": "TEST011",
+      "pos_code_case_option_group_item": "TEST011"
+    },
+    "title": {
+      "translation": {
+        "ja": "終了済みキャンペーンバーガー（昨日まで）"
+      }
+    },
+    "updated_at": "2025-01-25T09:00:00.000Z",
+    "order_method": "TAKE_OUT",
+    "is_auth_required": false,
+    "relative_sales_end_at": -1,
+    "relative_sales_start_at": -5,
+    "sales_period_type": "RELATIVE",
+    "temporary_sold_out_at": null,
+    "limit_of_purchase": null
+  }
+]

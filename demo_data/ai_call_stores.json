@@ -1,0 +1,12 @@
+{
+    "auth_store_id": 1,
+    "called_phone_number": "+811234567890",
+    "forwarding_phone_number": "+811234567890",
+    "store_name":"８番らーめん 泉ヶ丘店",
+    "store_name_kana":"ハチバンラーメン イズミガオカテン",
+    "cooking_time": 30,
+    "takeout_start_days_offset": 0,
+    "takeout_end_days_offset": 10,
+    "store_state": "accepting",
+    "created_at": "2025-06-10 10:00:00"
+}

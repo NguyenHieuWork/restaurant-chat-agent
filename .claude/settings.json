@@ -1,0 +1,50 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:*)",
+      "Bash(python:*)",
+      "Bash(find:*)",
+      "Bash(pip:*)",
+      "Bash(grep:*)",
+      "Bash(uv:*)",
+      "Bash(mkdir:*)",
+      "Bash(touch:*)",
+      "Bash(git:*)",
+      "mcp__github__get_pull_request",
+      "mcp__github__get_pull_request_files"
+    ],
+    "deny": []
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "jq -r '.tool_input.file_path | select(endswith(\".py\"))' | xargs -r uv run --frozen ruff format ."
+          },
+          {
+            "type": "command",
+            "command": "jq -r '.tool_input.file_path | select(endswith(\".py\"))' | xargs -r uv run --frozen ruff check --fix ."
+          },
+          {
+            "type": "command",
+            "command": "jq -r '.tool_input.file_path | select(endswith(\".py\"))' | xargs -r uv run --frozen ty check"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/check-development-status.sh"
+          }
+        ]
+      }
+    ]
+  }
+}

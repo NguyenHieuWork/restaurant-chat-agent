@@ -1,0 +1,41 @@
+{
+    "TableName": "ai_call_stores",
+    "AttributeDefinitions": [
+        {
+            "AttributeName": "auth_store_id",
+            "AttributeType": "N"
+        },
+        {
+            "AttributeName": "called_phone_number",
+            "AttributeType": "S"
+        }
+    ],
+    "KeySchema": [
+        {
+            "AttributeName": "auth_store_id",
+            "KeyType": "HASH"
+        }
+    ],
+    "GlobalSecondaryIndexes": [
+        {
+            "IndexName": "called_phone_number-index",
+            "KeySchema": [
+                {
+                    "AttributeName": "called_phone_number",
+                    "KeyType": "HASH"
+                }
+            ],
+            "Projection": {
+                "ProjectionType": "ALL"
+            },
+            "ProvisionedThroughput": {
+                "ReadCapacityUnits": 5,
+                "WriteCapacityUnits": 5
+            }
+        }
+    ],
+    "ProvisionedThroughput": {
+        "ReadCapacityUnits": 5,
+        "WriteCapacityUnits": 5
+    }
+}

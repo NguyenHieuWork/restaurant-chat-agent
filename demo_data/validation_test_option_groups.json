@@ -1,0 +1,113 @@
+[
+  {
+    "_id": "test-option-group-001",
+    "brand_option_group_id": "test-brand-option-group-001",
+    "created_at": "2025-01-25T09:00:00.000Z",
+    "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+    "delivery_store_item_sort_objects": [
+      {
+        "id": "test-option-item-001",
+        "sort_index": 0
+      },
+      {
+        "id": "test-option-item-002",
+        "sort_index": 1
+      }
+    ],
+    "memo": "必須選択のオプショングループ",
+    "quantity": {
+      "min": 1,
+      "max": 2,
+      "max_same_option": 1
+    },
+    "title": {
+      "translation": {
+        "ja": "トッピング（必須）"
+      }
+    },
+    "updated_at": "2025-01-25T09:00:00.000Z",
+    "takeout": {
+      "pos_code": "TESTGRP001"
+    },
+    "delivery": {
+      "pos_code": null
+    },
+    "eat_in": {
+      "pos_code": null
+    }
+  },
+  {
+    "_id": "test-option-group-002",
+    "brand_option_group_id": "test-brand-option-group-002",
+    "created_at": "2025-01-25T09:00:00.000Z",
+    "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+    "delivery_store_item_sort_objects": [
+      {
+        "id": "test-salad-item-001",
+        "sort_index": 0
+      },
+      {
+        "id": "test-salad-item-002",
+        "sort_index": 1
+      },
+      {
+        "id": "test-salad-item-003",
+        "sort_index": 2
+      }
+    ],
+    "memo": "最大選択数と同一オプション制限のテスト",
+    "quantity": {
+      "min": 0,
+      "max": 3,
+      "max_same_option": 2
+    },
+    "title": {
+      "translation": {
+        "ja": "サラダトッピング（3つまで）"
+      }
+    },
+    "updated_at": "2025-01-25T09:00:00.000Z",
+    "takeout": {
+      "pos_code": "TESTGRP002"
+    },
+    "delivery": {
+      "pos_code": null
+    },
+    "eat_in": {
+      "pos_code": null
+    }
+  },
+  {
+    "_id": "test-option-group-003",
+    "brand_option_group_id": "test-brand-option-group-003",
+    "created_at": "2025-01-25T09:00:00.000Z",
+    "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+    "delivery_store_item_sort_objects": [
+      {
+        "id": "test-nested-item-001",
+        "sort_index": 0
+      }
+    ],
+    "memo": "ネストされたオプショングループのテスト",
+    "quantity": {
+      "min": 0,
+      "max": 1,
+      "max_same_option": 1
+    },
+    "title": {
+      "translation": {
+        "ja": "ドリンクサイズ"
+      }
+    },
+    "updated_at": "2025-01-25T09:00:00.000Z",
+    "takeout": {
+      "pos_code": "TESTGRP003"
+    },
+    "delivery": {
+      "pos_code": null
+    },
+    "eat_in": {
+      "pos_code": null
+    }
+  }
+]

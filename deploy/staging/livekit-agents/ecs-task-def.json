@@ -1,0 +1,132 @@
+{
+  "family": "livekit-agents",
+  "networkMode": "awsvpc",
+  "requiresCompatibilities": ["FARGATE"],
+  "cpu": "512",
+  "memory": "1024",
+  "runtimePlatform": {
+    "cpuArchitecture": "ARM64",
+    "operatingSystemFamily": "LINUX"
+  },
+  "executionRoleArn": "arn:aws:iam::767398131859:role/stg-camelaicall-voice-agent-livekit-agents-task-exec-role",
+  "taskRoleArn": "arn:aws:iam::767398131859:role/stg-camelaicall-voice-agent-livekit-agents-task-role",
+  "containerDefinitions": [
+    {
+      "name": "init",
+      "image": "public.ecr.aws/amazonlinux/amazonlinux:2023-minimal",
+      "essential": false,
+      "command": [
+        "sh",
+        "-c",
+        "echo \"$GOOGLE_SERVICE_ACCOUNT_KEY_JSON\" > /app/google-credentials/google-credentials.json"
+      ],
+      "secrets": [
+        {
+          "name": "GOOGLE_SERVICE_ACCOUNT_KEY_JSON",
+          "valueFrom": "arn:aws:ssm:ap-northeast-1:767398131859:parameter/stg-camelaicall-backend/GOOGLE_SERVICE_ACCOUNT_KEY_JSON"
+        }
+      ],
+      "mountPoints": [
+        {
+          "sourceVolume": "shared-data",
+          "containerPath": "/app/google-credentials"
+        }
+      ],
+      "logConfiguration": {
+        "logDriver": "awslogs",
+        "options": {
+          "awslogs-group": "/ecs/logs/stg-camelaicall-voice-agent-livekit-agents",
+          "awslogs-region": "ap-northeast-1",
+          "awslogs-stream-prefix": "init"
+        }
+      }
+    },
+    {
+      "name": "livekit-agent",
+      "image": "767398131859.dkr.ecr.ap-northeast-1.amazonaws.com/stg-camelaicall-voice-agent:20250729-163921",
+      "cpu": 512,
+      "memory": 1024,
+      "essential": true,
+      "environment": [
+        {
+          "name": "GOOGLE_APPLICATION_CREDENTIALS",
+          "value": "/app/google-credentials/google-credentials.json"
+        },
+        {
+          "name": "LIVEKIT_URL",
+          "value": "wss://camelaicall-qqb9sgpi.livekit.cloud"
+        },
+        {
+          "name": "LIVEKIT_TTS_SPEED",
+          "value": "1.2"
+        },
+        {
+          "name": "AWS_REGION",
+          "value": "ap-northeast-1"
+        },
+        {
+          "name": "DYNAMODB_TABLE_STORES",
+          "value": "stg-camelaicall-stores"
+        },
+        {
+          "name": "DYNAMODB_TABLE_SESSIONS",
+          "value": "stg-camelaicall-sessions"
+        },
+        {
+          "name": "DYNAMODB_TABLE_CONVERSATIONS",
+          "value": "stg-camelaicall-session-conversations"
+        },
+        {
+          "name": "DYNAMODB_ENDPOINT_URL",
+          "value": "https://dynamodb.ap-northeast-1.amazonaws.com"
+        },
+        {
+          "name": "TZ",
+          "value": "Asia/Tokyo"
+        },
+        {
+          "name": "SLACK_CHANNEL_NAME",
+          "value": "#notif_aicall_order_test"
+        }
+      ],
+      "secrets": [
+        {
+          "name": "LIVEKIT_API_KEY",
+          "valueFrom": "arn:aws:ssm:ap-northeast-1:767398131859:parameter/stg-camelaicall-backend/LIVEKIT_API_KEY"
+        },
+        {
+          "name": "LIVEKIT_API_SECRET",
+          "valueFrom": "arn:aws:ssm:ap-northeast-1:767398131859:parameter/stg-camelaicall-backend/LIVEKIT_API_SECRET"
+        },
+        {
+          "name": "DEEPGRAM_API_KEY",
+          "valueFrom": "arn:aws:ssm:ap-northeast-1:767398131859:parameter/stg-camelaicall-backend/DEEPGRAM_API_KEY"
+        },
+        {
+          "name": "SLACK_WEBHOOK_URL",
+          "valueFrom": "arn:aws:ssm:ap-northeast-1:767398131859:parameter/stg-camelaicall-backend/SLACK_WEBHOOK_URL"
+        }
+      ],
+      "logConfiguration": {
+        "logDriver": "awslogs",
+        "options": {
+          "awslogs-group": "/ecs/logs/stg-camelaicall-voice-agent-livekit-agents",
+          "awslogs-region": "ap-northeast-1",
+          "awslogs-stream-prefix": "livekit-agent"
+        }
+      },
+      "mountPoints": [
+        {
+          "sourceVolume": "shared-data",
+          "containerPath": "/app/google-credentials",
+          "readOnly": true
+        }
+      ]
+    }
+  ],
+  "volumes": [
+    {
+      "name": "shared-data"
+    }
+  ]
+}

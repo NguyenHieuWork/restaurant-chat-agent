@@ -1,0 +1,277 @@
+[
+    {
+      "_id": "70681d5d-78fe-4133-986a-5dc0507bef8a",
+      "brand_option_group_id": "4fe65199-e897-4814-ab2d-6ebda206dd61",
+      "created_at": "2024-10-31T21:30:25.804Z",
+      "delivery": {
+        "pos_code": null
+      },
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_item_sort_objects": [
+        {
+          "id": "d4189a30-c1d8-4af1-b62c-2d1de369607c",
+          "sort_index": 0
+        },
+        {
+          "id": "ac1b177e-1e81-4df9-b398-0e6adbc2b17d",
+          "sort_index": 0
+        }
+      ],
+      "eat_in": {
+        "pos_code": null
+      },
+      "memo": "北陸・児島",
+      "quantity": {
+        "min": 0,
+        "max": 2,
+        "max_same_option": 1
+      },
+      "takeout": {
+        "pos_code": "25"
+      },
+      "title": {
+        "translation": {
+          "ja": "冷凍商品オプション"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.117Z"
+    },
+    {
+      "_id": "437233e8-1239-4b53-a00c-5d04b427a67b",
+      "brand_option_group_id": "5e9e9f0c-f913-4444-a0d3-643e3a2434ff",
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_item_sort_objects": [
+        {
+          "id": "51a95e2f-e97e-42e2-a34f-8050822eeb08",
+          "sort_index": 0
+        }
+      ],
+      "memo": "北陸・児島",
+      "quantity": {
+        "min": 0,
+        "max": 1,
+        "max_same_option": 1
+      },
+      "title": {
+        "translation": {
+          "ja": "野菜の量"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.121Z",
+      "takeout": {
+        "pos_code": "10"
+      },
+      "delivery": {
+        "pos_code": null
+      },
+      "eat_in": {
+        "pos_code": null
+      }
+    },
+    {
+      "_id": "51a6ddf4-9570-4b49-b54c-f68de2ec7301",
+      "brand_option_group_id": "b513d14e-2e37-4b2e-ab08-6f32dbd46536",
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_item_sort_objects": [
+        {
+          "id": "9b8c8085-9a66-4e32-a10b-1a479cd97d75",
+          "sort_index": 0
+        }
+      ],
+      "memo": "北陸・児島",
+      "quantity": {
+        "min": 0,
+        "max": 1,
+        "max_same_option": 1
+      },
+      "title": {
+        "translation": {
+          "ja": "めんの量（細麺）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.123Z",
+      "takeout": {
+        "pos_code": "16"
+      },
+      "delivery": {
+        "pos_code": null
+      },
+      "eat_in": {
+        "pos_code": null
+      }
+    },
+    {
+      "_id": "f4695d5c-5145-4c44-8343-63a7dbd783e5",
+      "brand_option_group_id": "a86e3589-22ba-4788-a122-5add600f315c",
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_item_sort_objects": [
+        {
+          "id": "d2067238-9147-4e94-93d8-7f6fe55ffc40",
+          "sort_index": 0
+        },
+        {
+          "id": "cf62a1ea-9eea-4e65-83ba-1a2a7b19bd24",
+          "sort_index": 0
+        },
+        {
+          "id": "3a66bf2c-30c0-4351-b0e2-6f5553bd575e",
+          "sort_index": 0
+        },
+        {
+          "id": "c8c6045b-30e3-4cf5-a994-c0e763c37e01",
+          "sort_index": 0
+        },
+        {
+          "id": "7e519aa6-f948-483d-8246-c38969bf34cc",
+          "sort_index": 0
+        }
+      ],
+      "memo": "北陸",
+      "quantity": {
+        "min": 0,
+        "max": 5,
+        "max_same_option": 1
+      },
+      "title": {
+        "translation": {
+          "ja": "トッピング１"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.112Z",
+      "takeout": {
+        "pos_code": "9"
+      },
+      "delivery": {
+        "pos_code": null
+      },
+      "eat_in": {
+        "pos_code": null
+      }
+    },
+    {
+      "_id": "fd7633a2-c736-4f22-a1ca-a5256828798e",
+      "brand_option_group_id": "f30ffc39-745c-4b30-afc0-57f1bc342276",
+      "created_at": "2025-05-08T21:30:25.429Z",
+      "delivery": {
+        "pos_code": null
+      },
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_item_sort_objects": [
+        {
+          "id": "9d4b8272-fd46-4102-beb2-24b3692200a8",
+          "sort_index": 0
+        },
+        {
+          "id": "3d6696ca-19b5-41b6-90e9-41e18362d79d",
+          "sort_index": 0
+        },
+        {
+          "id": "0326bb97-28b5-4492-96e6-bd51973c2d73",
+          "sort_index": 0
+        }
+      ],
+      "eat_in": {
+        "pos_code": null
+      },
+      "memo": "北陸",
+      "quantity": {
+        "min": 0,
+        "max": 3,
+        "max_same_option": 1
+      },
+      "takeout": {
+        "pos_code": "24"
+      },
+      "title": {
+        "translation": {
+          "ja": "麻辣トッピング"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.131Z"
+    },
+    {
+      "_id": "821bd6a7-20a7-413e-892b-c4e61090472c",
+      "brand_option_group_id": "d8ba50bf-de14-44fc-b32f-77a04869c61f",
+      "created_at": "2025-04-20T21:31:09.538Z",
+      "delivery": {
+        "pos_code": null
+      },
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_item_sort_objects": [
+        {
+          "id": "cf62a1ea-9eea-4e65-83ba-1a2a7b19bd24",
+          "sort_index": 1
+        },
+        {
+          "id": "3a66bf2c-30c0-4351-b0e2-6f5553bd575e",
+          "sort_index": 2
+        },
+        {
+          "id": "c8c6045b-30e3-4cf5-a994-c0e763c37e01",
+          "sort_index": 3
+        },
+        {
+          "id": "7e519aa6-f948-483d-8246-c38969bf34cc",
+          "sort_index": 4
+        }
+      ],
+      "eat_in": {
+        "pos_code": null
+      },
+      "memo": "北陸・児島",
+      "quantity": {
+        "min": 0,
+        "max": 4,
+        "max_same_option": 1
+      },
+      "takeout": {
+        "pos_code": "22"
+      },
+      "title": {
+        "translation": {
+          "ja": "冷めん トッピング"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.134Z"
+    },
+    {
+      "_id": "ed4228dc-056b-465f-bb46-ec674e14a5ab",
+      "brand_option_group_id": "7af4aade-8cd3-48fb-8e49-eeec811763f7",
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_item_sort_objects": [
+        {
+          "id": "51a95e2f-e97e-42e2-a34f-8050822eeb08",
+          "sort_index": 0
+        },
+        {
+          "id": "5d8b440a-fed9-44a1-a7f6-e6b1baa19b1b",
+          "sort_index": 0
+        }
+      ],
+      "memo": "北陸\n\n",
+      "quantity": {
+        "min": 0,
+        "max": 1,
+        "max_same_option": 1
+      },
+      "title": {
+        "translation": {
+          "ja": "めん・野菜の量"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.114Z",
+      "takeout": {
+        "pos_code": "9"
+      },
+      "delivery": {
+        "pos_code": null
+      },
+      "eat_in": {
+        "pos_code": null
+      }
+    }
+  ]

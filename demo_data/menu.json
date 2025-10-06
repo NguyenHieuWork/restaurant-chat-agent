@@ -1,0 +1,105 @@
+[
+    {
+      "_id": "89e97607-b0c5-41d2-a83a-50b86bf494ce",
+      "brand_menu_hour_id": "da019e84-11f6-4fb8-a518-97bd51d788ab",
+      "brand_menu_id": "926d7f82-6e2a-4721-ae2d-6d97e512eb87",
+      "created_at": "2023-11-23T02:01:46.902Z",
+      "day_of_week_periods": [
+        {
+          "day_of_week": "MONDAY",
+          "periods": [
+            {
+              "start_time": "1030",
+              "end_time": "2230"
+            }
+          ]
+        },
+        {
+          "day_of_week": "TUESDAY",
+          "periods": [
+            {
+              "start_time": "1030",
+              "end_time": "2230"
+            }
+          ]
+        },
+        {
+          "day_of_week": "WEDNESDAY",
+          "periods": [
+            {
+              "start_time": "1030",
+              "end_time": "2230"
+            }
+          ]
+        },
+        {
+          "day_of_week": "THURSDAY",
+          "periods": [
+            {
+              "start_time": "1030",
+              "end_time": "2230"
+            }
+          ]
+        },
+        {
+          "day_of_week": "FRIDAY",
+          "periods": [
+            {
+              "start_time": "1030",
+              "end_time": "2230"
+            }
+          ]
+        },
+        {
+          "day_of_week": "SATURDAY",
+          "periods": [
+            {
+              "start_time": "1030",
+              "end_time": "2230"
+            }
+          ]
+        },
+        {
+          "day_of_week": "SUNDAY",
+          "periods": [
+            {
+              "start_time": "1030",
+              "end_time": "2230"
+            }
+          ]
+        }
+      ],
+      "delivery_store_category_ids": null,
+      "delivery_store_category_sort_objects": [
+        {
+          "id": "d546eaf6-e29d-4069-84a6-633b1609a942",
+          "sort_index": 1
+        },
+        {
+          "id": "939a1bc4-0ebe-4746-afd7-2dc71a39923f",
+          "sort_index": 2
+        },
+        {
+          "id": "76b276cf-61ef-4d5b-9931-38e7f3af3f34",
+          "sort_index": 3
+        },
+        {
+          "id": "77ee7f9b-9b5f-4079-9ba1-58c418cde307",
+          "sort_index": 4
+        },
+        {
+          "id": "08709f80-0d95-4e52-8c4b-3fc0d6cec002",
+          "sort_index": 5
+        }
+      ],
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "memo": "・泉ヶ丘店 POS連携テスト開始：2024年07月03日\n・直営全店 POS連携開始：2024年12月23日\n・出前館はPOS連携上、択一選択の設定はできません。：2024年11月25日",
+      "sort_index": 1,
+      "title": {
+        "translation": {
+          "ja": "RC北陸"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.882Z"
+    }
+  ]

@@ -1,0 +1,2545 @@
+[
+    {
+      "_id": "5d8b440a-fed9-44a1-a7f6-e6b1baa19b1b",
+      "brand_item_id": "9406561f-aec3-41bf-8d95-8a53e43216bb",
+      "can_serve_alone": false,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": null,
+      "image_url": null,
+      "memo": "北陸",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 216,
+        "tax_rate": 8,
+        "pos_code": null,
+        "pos_code_case_option_group_item": "361"
+      },
+      "title": {
+        "translation": {
+          "ja": "太麺大盛り（1玉）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.061Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "temporary_sold_out_at": null,
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "7b2a75b2-0dfc-4441-a6a8-12ba223581a5",
+      "brand_item_id": "feba0eed-e2d6-471d-9bed-17ec37f975a1",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": "ジューシーで柔らかい国産鶏むね肉を使用。大人から子供まで大人気のメニューです。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231204/1701666628568",
+      "memo": "北陸・児島\n",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 1036,
+        "tax_rate": 8,
+        "pos_code": "130",
+        "pos_code_case_option_group_item": "130"
+      },
+      "title": {
+        "translation": {
+          "ja": "鶏の唐揚げ　2人前"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.026Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "2f3d3f0c-3aa9-47a2-8bb0-88c7abe6059c",
+      "brand_item_id": "34be5b22-2957-4afc-9405-55b87eb0f371",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": "パリッとした食感で具がたっぷり。食べ応えのある春巻きです。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231123/1700704104211",
+      "memo": "北陸・児島\n",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 410,
+        "tax_rate": 8,
+        "pos_code": "127",
+        "pos_code_case_option_group_item": "127"
+      },
+      "title": {
+        "translation": {
+          "ja": "春巻き　1人前（2本）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.037Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "51a95e2f-e97e-42e2-a34f-8050822eeb08",
+      "brand_item_id": "3901a263-be10-4355-81d7-d65f8484266a",
+      "can_serve_alone": false,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": null,
+      "image_url": null,
+      "memo": "北陸・児島",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 237,
+        "tax_rate": 8,
+        "pos_code": null,
+        "pos_code_case_option_group_item": "362"
+      },
+      "title": {
+        "translation": {
+          "ja": "野菜増し"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.109Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "9d4b8272-fd46-4102-beb2-24b3692200a8",
+      "brand_item_id": "ea5f5544-5c64-42e0-8457-0776b834c2d7",
+      "can_serve_alone": false,
+      "created_at": "2025-05-08T21:30:25.429Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": null,
+      "image_url": null,
+      "is_auth_required": false,
+      "limit_of_purchase": null,
+      "memo": "北陸",
+      "order_method": "TAKE_OUT",
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_end_at": "202506302359",
+      "sales_period_type": "ABSOLUTE",
+      "sales_start_at": "202505090630",
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 64,
+        "tax_rate": 8,
+        "pos_code": null,
+        "pos_code_case_option_group_item": "377"
+      },
+      "title": {
+        "translation": {
+          "ja": "カラ増し（鬼辛８唐辛子）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.071Z"
+    },
+    {
+      "_id": "72dae436-7bde-4942-b275-03ccfc298f45",
+      "brand_item_id": "e1f8bff9-91fc-4182-aa5c-3cdc6e0e2f4f",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": "焼き目はパリッと具はジューシー。8番自慢の餃子です。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231113/1699843890630",
+      "memo": "北陸・児島",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 583,
+        "tax_rate": 8,
+        "pos_code": "129",
+        "pos_code_case_option_group_item": "129"
+      },
+      "title": {
+        "translation": {
+          "ja": "８番餃子　2人前（12個）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.904Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "07ab1b03-c212-4dd7-be29-1a32f6b8395d",
+      "brand_item_id": "2f094933-e943-41b6-aff5-95b870ca813a",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "f4695d5c-5145-4c44-8343-63a7dbd783e5",
+          "sort_index": 1
+        },
+        {
+          "id": "51a6ddf4-9570-4b49-b54c-f68de2ec7301",
+          "sort_index": 2
+        }
+      ],
+      "description": "特製チャーシューをたっぷり使用したらーめん。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231130/1701321063718",
+      "memo": "北陸",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 1004,
+        "tax_rate": 8,
+        "pos_code": "383",
+        "pos_code_case_option_group_item": "383"
+      },
+      "title": {
+        "translation": {
+          "ja": "ちゃあしゅうめん（醤油味）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.907Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "6de16994-51fd-4aef-b3c6-28383711c212",
+      "brand_item_id": "a4855198-775c-4dd3-87e8-51fdd78fa740",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "f4695d5c-5145-4c44-8343-63a7dbd783e5",
+          "sort_index": 1
+        },
+        {
+          "id": "51a6ddf4-9570-4b49-b54c-f68de2ec7301",
+          "sort_index": 2
+        }
+      ],
+      "description": "あっさりしょうゆ味のシンプルならーめん。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231123/1700703359759",
+      "memo": "北陸",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 702,
+        "tax_rate": 8,
+        "pos_code": "382",
+        "pos_code_case_option_group_item": "382"
+      },
+      "title": {
+        "translation": {
+          "ja": "中華麺"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.910Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "c8c6045b-30e3-4cf5-a994-c0e763c37e01",
+      "brand_item_id": "39f2f1c4-7a58-4cce-980a-93fb2a08287e",
+      "can_serve_alone": false,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": null,
+      "image_url": null,
+      "memo": "北陸・児島",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 162,
+        "tax_rate": 8,
+        "pos_code": null,
+        "pos_code_case_option_group_item": "366"
+      },
+      "title": {
+        "translation": {
+          "ja": "メンマ"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.913Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "61f4e087-5722-4be9-bc0d-c31f487f7e9b",
+      "brand_item_id": "4c45ac18-7caf-403b-bd6d-804e75448207",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "f4695d5c-5145-4c44-8343-63a7dbd783e5",
+          "sort_index": 1
+        },
+        {
+          "id": "ed4228dc-056b-465f-bb46-ec674e14a5ab",
+          "sort_index": 2
+        }
+      ],
+      "description": "\"コーンの甘みとバター風味の香りがコクをプラス。\nアレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。\"",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231204/1701666494517",
+      "memo": "北陸",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 1026,
+        "tax_rate": 8,
+        "pos_code": "278",
+        "pos_code_case_option_group_item": "278"
+      },
+      "title": {
+        "translation": {
+          "ja": "野菜コーンバター風味らーめん　塩"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.922Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "7e519aa6-f948-483d-8246-c38969bf34cc",
+      "brand_item_id": "d946213d-582a-443a-a90b-6d61fd319863",
+      "can_serve_alone": false,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": null,
+      "image_url": null,
+      "memo": "北陸・児島",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 313,
+        "tax_rate": 8,
+        "pos_code": null,
+        "pos_code_case_option_group_item": "367"
+      },
+      "title": {
+        "translation": {
+          "ja": "チャーシュー（4枚）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.925Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "cca451bd-2dfb-48b8-af6c-9276093e5d92",
+      "brand_item_id": "37627c13-d396-4a58-9627-08421cadf118",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "f4695d5c-5145-4c44-8343-63a7dbd783e5",
+          "sort_index": 1
+        },
+        {
+          "id": "ed4228dc-056b-465f-bb46-ec674e14a5ab",
+          "sort_index": 2
+        }
+      ],
+      "description": "特製チャーシューをたっぷり使用したらーめん。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231113/1699844764801",
+      "memo": "北陸",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 1123,
+        "tax_rate": 8,
+        "pos_code": "291",
+        "pos_code_case_option_group_item": "291"
+      },
+      "title": {
+        "translation": {
+          "ja": "野菜ちゃあしゅうめん　味噌"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.930Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "0326bb97-28b5-4492-96e6-bd51973c2d73",
+      "brand_item_id": "fe5bdd3e-3d11-4472-ae10-77e6833cf590",
+      "can_serve_alone": false,
+      "created_at": "2025-05-08T21:30:25.429Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": null,
+      "image_url": null,
+      "is_auth_required": false,
+      "limit_of_purchase": null,
+      "memo": "北陸",
+      "order_method": "TAKE_OUT",
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_end_at": "202506302359",
+      "sales_period_type": "ABSOLUTE",
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 194,
+        "tax_rate": 8,
+        "pos_code": null,
+        "pos_code_case_option_group_item": "375"
+      },
+      "title": {
+        "translation": {
+          "ja": "辛肉増し（旨辛の麻辣肉味噌）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.933Z"
+    },
+    {
+      "_id": "900cecc5-d1e7-451f-a29a-3819d233067b",
+      "brand_item_id": "d835257f-ce53-4e08-af9c-c0a4c0acfeba",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "f4695d5c-5145-4c44-8343-63a7dbd783e5",
+          "sort_index": 1
+        },
+        {
+          "id": "437233e8-1239-4b53-a00c-5d04b427a67b",
+          "sort_index": 2
+        }
+      ],
+      "description": "\"野菜の量はそのまま、麺が半分の野菜らーめん。4種の野菜（キャベツ、玉ねぎ、にんじん、もやし）と、チャーシュー、メンマ、「ハチカマ」がのった、人気商品です。\nアレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。\"",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231204/1701666248594",
+      "memo": "北陸",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 734,
+        "tax_rate": 8,
+        "pos_code": "256",
+        "pos_code_case_option_group_item": "256"
+      },
+      "title": {
+        "translation": {
+          "ja": "（麺1/2）小さな野菜らーめん　塩"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.939Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "20773b26-f14b-41b7-a3ac-4791bb4b5094",
+      "brand_item_id": "1bf10f09-670f-4380-b7df-b7b3bca6b5d4",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "f4695d5c-5145-4c44-8343-63a7dbd783e5",
+          "sort_index": 1
+        },
+        {
+          "id": "ed4228dc-056b-465f-bb46-ec674e14a5ab",
+          "sort_index": 2
+        }
+      ],
+      "description": "とんこつ醤油味。濃厚なとんこつスープに、小豆島産本醸造醤油と、香り高いマー油が生み出す深い味。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231113/1699844474976",
+      "memo": "北陸",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 928,
+        "tax_rate": 8,
+        "pos_code": "210",
+        "pos_code_case_option_group_item": "210"
+      },
+      "title": {
+        "translation": {
+          "ja": "野菜こく旨らーめん（とんこつ醤油味）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.943Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "a389788b-06fb-447e-82f6-e9f0e1c35dfc",
+      "brand_item_id": "c1040799-3ca9-4632-ae57-b8467a055779",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "f4695d5c-5145-4c44-8343-63a7dbd783e5",
+          "sort_index": 1
+        },
+        {
+          "id": "ed4228dc-056b-465f-bb46-ec674e14a5ab",
+          "sort_index": 2
+        }
+      ],
+      "description": "胡麻の風味とコクがさらにアップしました。4種の野菜（キャベツ、玉ねぎ、にんじん、もやし）がのった、胡麻だれのコクの深い味わい。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231113/1699844364494",
+      "memo": "北陸",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 1080,
+        "tax_rate": 8,
+        "pos_code": "211",
+        "pos_code_case_option_group_item": "211"
+      },
+      "title": {
+        "translation": {
+          "ja": "野菜担々麺"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.946Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "e6c01439-d59b-46da-933a-e45f45bff4b0",
+      "brand_item_id": "70b578e8-5170-490a-8ed0-eee350eaaa04",
+      "can_serve_alone": true,
+      "created_at": "2025-01-15T02:08:24.337Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": "唐揚げとパリッと具だくさんの春巻きのセットです。唐揚げは、ジューシーで柔らかい国産鶏むね肉を使用しています。\nアレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231113/1699844109798",
+      "is_auth_required": false,
+      "limit_of_purchase": null,
+      "memo": "北陸",
+      "order_method": "TAKE_OUT",
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_end_at": null,
+      "sales_period_type": "NONE",
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 918,
+        "tax_rate": 8,
+        "pos_code": "273",
+        "pos_code_case_option_group_item": "273"
+      },
+      "title": {
+        "translation": {
+          "ja": "点心セット（各1人前）唐揚げ・春巻き"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.948Z"
+    },
+    {
+      "_id": "62f78546-bf2f-4420-b366-70cad434b2ba",
+      "brand_item_id": "4a315637-4c56-4763-94e1-e93e40e8e4b3",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "f4695d5c-5145-4c44-8343-63a7dbd783e5",
+          "sort_index": 1
+        },
+        {
+          "id": "ed4228dc-056b-465f-bb46-ec674e14a5ab",
+          "sort_index": 2
+        }
+      ],
+      "description": "特製チャーシューをたっぷり使用したらーめん。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231204/1701666427066",
+      "memo": "北陸",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 1123,
+        "tax_rate": 8,
+        "pos_code": "292",
+        "pos_code_case_option_group_item": "292"
+      },
+      "title": {
+        "translation": {
+          "ja": "野菜ちゃあしゅうめん　塩"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.951Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "f223d738-3838-48e6-8faf-38858feff38c",
+      "brand_item_id": "5d614e94-6106-4582-983a-cd233d626393",
+      "can_serve_alone": true,
+      "created_at": "2025-05-22T21:31:23.882Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "f4695d5c-5145-4c44-8343-63a7dbd783e5",
+          "sort_index": 1
+        },
+        {
+          "id": "fd7633a2-c736-4f22-a1ca-a5256828798e",
+          "sort_index": 2
+        }
+      ],
+      "description": "3種の山椒（花椒・青山椒・和山椒）の痺れや華やかな香り、爽やかな柑橘系の香りを加えた香り高さが特徴です。鰹や昆布、チキンの旨みが特長の汁なしまぜそば「唐麺」 に、旨辛な「麻辣辛肉味噌」とシビカラな「麻辣オイル」をトッピングした、クセになるおいしさ。召し上がる前に具材をよく混ぜることをお奨めします。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20240516/1715824333542",
+      "is_auth_required": false,
+      "limit_of_purchase": null,
+      "memo": "北陸",
+      "order_method": "TAKE_OUT",
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_end_at": "202506302359",
+      "sales_period_type": "ABSOLUTE",
+      "sales_start_at": "202505230630",
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 1004,
+        "tax_rate": 8,
+        "pos_code": "461",
+        "pos_code_case_option_group_item": "461"
+      },
+      "title": {
+        "translation": {
+          "ja": "【期間限定】麻辣唐麺"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.954Z"
+    },
+    {
+      "_id": "419c4dd6-0d49-490e-b129-1a81c57696e3",
+      "brand_item_id": "0e015d4d-0605-4d7e-a35d-9ae7a70c814b",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "f4695d5c-5145-4c44-8343-63a7dbd783e5",
+          "sort_index": 1
+        },
+        {
+          "id": "ed4228dc-056b-465f-bb46-ec674e14a5ab",
+          "sort_index": 2
+        }
+      ],
+      "description": "4種の野菜（キャベツ、玉ねぎ、にんじん、もやし）と、メンマ、「ハチカマ」がのった、人気商品です。※チャーシューは入っておりません。 \nアレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231113/1699844400418",
+      "memo": "北陸",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 810,
+        "tax_rate": 8,
+        "pos_code": "208",
+        "pos_code_case_option_group_item": "208"
+      },
+      "title": {
+        "translation": {
+          "ja": "野菜らーめん　バター風味"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.957Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "51c82764-95e8-4077-a70a-d9006a2be90e",
+      "brand_item_id": "a46481cc-2551-4dbc-b275-c638cee9f325",
+      "can_serve_alone": true,
+      "created_at": "2025-01-15T02:08:24.337Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": "8番自慢の餃子と、パリッと具だくさんの春巻きのセットです。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231113/1699844079945",
+      "is_auth_required": false,
+      "limit_of_purchase": null,
+      "memo": "北陸",
+      "order_method": "TAKE_OUT",
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_end_at": null,
+      "sales_period_type": "NONE",
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 691,
+        "tax_rate": 8,
+        "pos_code": "272",
+        "pos_code_case_option_group_item": "272"
+      },
+      "title": {
+        "translation": {
+          "ja": "点心セット（各1人前）餃子・春巻き"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.962Z"
+    },
+    {
+      "_id": "b0342835-e255-4baa-b4f8-a55c7015f86f",
+      "brand_item_id": "d0eae594-a481-46ca-b3f7-97b5c347deb7",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": "パリッとした食感で具がたっぷり。食べ応えのある春巻きです。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231123/1700704140690",
+      "memo": "北陸・児島",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 756,
+        "tax_rate": 8,
+        "pos_code": "131",
+        "pos_code_case_option_group_item": "131"
+      },
+      "title": {
+        "translation": {
+          "ja": "春巻き　2人前（4本）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.965Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "2aff00fc-0a77-4452-b99e-8cdd6a8bead2",
+      "brand_item_id": "5e4cccb7-b17e-4119-b6a9-1b113b77d0c3",
+      "can_serve_alone": true,
+      "created_at": "2025-03-31T21:31:05.964Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "70681d5d-78fe-4133-986a-5dc0507bef8a",
+          "sort_index": 1
+        }
+      ],
+      "description": "海老餃子は、お店の味をそのままに、お持ち帰り用「冷凍海老餃子」としても販売しています。 焼き・蒸しだけでなく、スープに入れても美味しい新・海老餃子。 おうちでも、美味しくアレンジして、ぜひ食卓の一品としてお楽しみください。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20240925/1727231350121",
+      "is_auth_required": false,
+      "limit_of_purchase": null,
+      "memo": "北陸・児島",
+      "order_method": "TAKE_OUT",
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_end_at": "202509302359",
+      "sales_period_type": "ABSOLUTE",
+      "sales_start_at": "202504010630",
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 1300,
+        "tax_rate": 8,
+        "pos_code": "105",
+        "pos_code_case_option_group_item": "105"
+      },
+      "title": {
+        "translation": {
+          "ja": "【春夏限定】冷凍 8番海老餃子（30個入り）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.968Z"
+    },
+    {
+      "_id": "ad5c62ba-a5de-40ac-ad4f-08a1f5ff531d",
+      "brand_item_id": "20c597dd-05cd-4407-ac98-0b95b8167019",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "70681d5d-78fe-4133-986a-5dc0507bef8a",
+          "sort_index": 1
+        }
+      ],
+      "description": "チャーシューの風味豊かな８番オリジナルの炒飯。お店の味をご自宅でも楽しめます。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20240925/1727231539377",
+      "memo": "北陸・児島",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 490,
+        "tax_rate": 8,
+        "pos_code": "301",
+        "pos_code_case_option_group_item": "301"
+      },
+      "title": {
+        "translation": {
+          "ja": "冷凍 ８番炒飯　1パック（1人前）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.975Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "8bcc83ce-e9af-43be-bcb7-040b64deca04",
+      "brand_item_id": "3ffb9355-dfb1-434a-b8a6-7bab67a1ec66",
+      "can_serve_alone": true,
+      "created_at": "2025-05-22T21:31:23.882Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "f4695d5c-5145-4c44-8343-63a7dbd783e5",
+          "sort_index": 1
+        },
+        {
+          "id": "fd7633a2-c736-4f22-a1ca-a5256828798e",
+          "sort_index": 2
+        }
+      ],
+      "description": "3種の山椒（花椒・青山椒・和山椒）の痺れや華やかな香り、爽やかな柑橘系の香りを加えた香り高さが特徴です。鰹や昆布、チキンの旨みが特長の汁なしまぜそば「唐麺」 に、旨辛な「麻辣辛肉味噌」とシビカラな「麻辣オイル」をトッピングした、クセになるおいしさ。召し上がる前に具材をよく混ぜることをお奨めします。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20240516/1715824464418",
+      "is_auth_required": false,
+      "limit_of_purchase": null,
+      "memo": "北陸",
+      "order_method": "TAKE_OUT",
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_end_at": "202506302359",
+      "sales_period_type": "ABSOLUTE",
+      "sales_start_at": "202505230630",
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 1220,
+        "tax_rate": 8,
+        "pos_code": "462",
+        "pos_code_case_option_group_item": "462"
+      },
+      "title": {
+        "translation": {
+          "ja": "【期間限定】麻辣唐麺２玉"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.978Z"
+    },
+    {
+      "_id": "e6cf4e41-df3a-4123-9cc7-f45ec60b6d93",
+      "brand_item_id": "975f08b8-d444-4c1d-9719-ad677711f3b1",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": null,
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231113/1699844552543",
+      "memo": "北陸・児島",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 500,
+        "tax_rate": 8,
+        "pos_code": "308",
+        "pos_code_case_option_group_item": "308"
+      },
+      "title": {
+        "translation": {
+          "ja": "８番餃子のタレ（375ml）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.981Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "9b8c8085-9a66-4e32-a10b-1a479cd97d75",
+      "brand_item_id": "a21598f0-af64-46f7-b985-f701cbfc01a9",
+      "can_serve_alone": false,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": null,
+      "image_url": null,
+      "memo": "北陸・児島",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 216,
+        "tax_rate": 8,
+        "pos_code": null,
+        "pos_code_case_option_group_item": "372"
+      },
+      "title": {
+        "translation": {
+          "ja": "細麺大盛り（1玉）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.986Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "181c71de-602c-4ae6-a585-1d3df2dadba3",
+      "brand_item_id": "9658696e-844a-4c00-b472-596b4965d57e",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "f4695d5c-5145-4c44-8343-63a7dbd783e5",
+          "sort_index": 1
+        },
+        {
+          "id": "ed4228dc-056b-465f-bb46-ec674e14a5ab",
+          "sort_index": 2
+        }
+      ],
+      "description": "\"コーンの甘みとバター風味の香りがコクをプラス。\nアレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。\"",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231113/1699844781068",
+      "memo": "北陸",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 1026,
+        "tax_rate": 8,
+        "pos_code": "277",
+        "pos_code_case_option_group_item": "277"
+      },
+      "title": {
+        "translation": {
+          "ja": "野菜コーンバター風味らーめん　味噌"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.990Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "5bbbd011-b866-46e5-8c50-4f02d8821347",
+      "brand_item_id": "5a1535ec-3f42-48e9-82f5-29792abaa70c",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "f4695d5c-5145-4c44-8343-63a7dbd783e5",
+          "sort_index": 1
+        },
+        {
+          "id": "ed4228dc-056b-465f-bb46-ec674e14a5ab",
+          "sort_index": 2
+        }
+      ],
+      "description": "\"4種の野菜（キャベツ、玉ねぎ、にんじん、もやし）と、チャーシュー、メンマ、「ハチカマ」がのった、人気商品です。\nアレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。\"",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231113/1699844426158",
+      "memo": "北陸",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 810,
+        "tax_rate": 8,
+        "pos_code": "205",
+        "pos_code_case_option_group_item": "205"
+      },
+      "title": {
+        "translation": {
+          "ja": "野菜らーめん　味噌"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.993Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "1cb88a64-183c-4164-9cbb-2957b288a182",
+      "brand_item_id": "928d6aed-910d-4e86-8fba-a0a68e0a532b",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": "揚げたてのカリッとした食感が、止まらないおいしさ。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231123/1700704201169",
+      "memo": "北陸・児島",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 345,
+        "tax_rate": 8,
+        "pos_code": "132",
+        "pos_code_case_option_group_item": "132"
+      },
+      "title": {
+        "translation": {
+          "ja": "フライドポテト"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.996Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "9b5e261b-f095-4abe-8803-e7fdd16b04d3",
+      "brand_item_id": "c010408a-7b3f-458a-9d90-c22abd0ae945",
+      "can_serve_alone": true,
+      "created_at": "2025-03-31T21:31:05.964Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": "4種の節と散布産昆布の風味と旨味が効いた特製タレを使用し、より風味豊かに仕上げました。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20240416/1713248304050",
+      "is_auth_required": false,
+      "limit_of_purchase": null,
+      "memo": "北陸・児島",
+      "order_method": "TAKE_OUT",
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_end_at": "202509302359",
+      "sales_period_type": "ABSOLUTE",
+      "sales_start_at": "202504010630",
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 928,
+        "tax_rate": 8,
+        "pos_code": "387",
+        "pos_code_case_option_group_item": "387"
+      },
+      "title": {
+        "translation": {
+          "ja": "【春夏限定】ざるらーめん 2玉"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.999Z"
+    },
+    {
+      "_id": "d481b0c8-ed96-4c27-a00c-6f470a268fb2",
+      "brand_item_id": "12d40412-a73c-4eb4-b9ba-aa1a42084089",
+      "can_serve_alone": true,
+      "created_at": "2024-09-01T21:30:33.129Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": "数量は「1」と ご入力ください。全ての商品に「割りばし・レンゲ」は付きません。\n",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20240816/1723789493590",
+      "is_auth_required": false,
+      "memo": "20240902～RC北陸テスト　",
+      "order_method": "TAKE_OUT",
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_end_at": null,
+      "sales_period_type": "NONE",
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 0,
+        "tax_rate": 8,
+        "pos_code": "957",
+        "pos_code_case_option_group_item": "957"
+      },
+      "title": {
+        "translation": {
+          "ja": "割りばし・レンゲ不要"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.001Z",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "ee2885b6-63a0-4208-9402-b1eb0f808854",
+      "brand_item_id": "44e4e58b-2cb4-4eb8-9ed9-818ef5d353c4",
+      "can_serve_alone": true,
+      "created_at": "2025-04-20T21:31:09.538Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "821bd6a7-20a7-413e-892b-c4e61090472c",
+          "sort_index": 1
+        }
+      ],
+      "description": "レモン果汁の爽やかな酸味が効いています。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20240416/1713248357568",
+      "is_auth_required": false,
+      "limit_of_purchase": null,
+      "memo": "北陸・児島",
+      "order_method": "TAKE_OUT",
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_end_at": "202509302359",
+      "sales_period_type": "ABSOLUTE",
+      "sales_start_at": "202504210630",
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 896,
+        "tax_rate": 8,
+        "pos_code": "213",
+        "pos_code_case_option_group_item": "213"
+      },
+      "title": {
+        "translation": {
+          "ja": "【春夏限定】冷めん 1玉（マヨネーズ付き）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.005Z"
+    },
+    {
+      "_id": "a2aeb4b6-86c8-4894-9bc6-8ec972853603",
+      "brand_item_id": "cacd5f40-6de4-4e87-9b08-17b07857d894",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "f4695d5c-5145-4c44-8343-63a7dbd783e5",
+          "sort_index": 1
+        },
+        {
+          "id": "51a6ddf4-9570-4b49-b54c-f68de2ec7301",
+          "sort_index": 2
+        }
+      ],
+      "description": "胡麻の風味とコクがさらにアップしました。胡麻タレのコクの深い味わい。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231113/1699843918119",
+      "memo": "北陸",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 993,
+        "tax_rate": 8,
+        "pos_code": "384",
+        "pos_code_case_option_group_item": "384"
+      },
+      "title": {
+        "translation": {
+          "ja": "担々麺"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.010Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "a109e59d-a00c-4562-ac42-0fdb694b8afe",
+      "brand_item_id": "5bfe5044-4d19-489f-a7c4-79a9ce3f04fa",
+      "can_serve_alone": true,
+      "created_at": "2025-03-31T21:31:05.964Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": "海老餃子6個と、8番餃子6個が入った、餃子コンビです。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20240416/1713248579452",
+      "is_auth_required": false,
+      "limit_of_purchase": null,
+      "memo": "北陸・児島",
+      "order_method": "TAKE_OUT",
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_end_at": "202509302359",
+      "sales_period_type": "ABSOLUTE",
+      "sales_start_at": "202504010630",
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 680,
+        "tax_rate": 8,
+        "pos_code": "104",
+        "pos_code_case_option_group_item": "104"
+      },
+      "title": {
+        "translation": {
+          "ja": "【春夏限定】餃子コンビ12個（8番餃子6個／海老餃子6個）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.013Z"
+    },
+    {
+      "_id": "3874d4b2-8594-4750-b737-6d1e78da18c8",
+      "brand_item_id": "a69e507b-8d24-427b-92ad-dd9fde49cd4b",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": "焼き目はパリッと具はジューシー。8番自慢の餃子です。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231113/1699844327678",
+      "memo": "北陸・児島",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 853,
+        "tax_rate": 8,
+        "pos_code": "133",
+        "pos_code_case_option_group_item": "133"
+      },
+      "title": {
+        "translation": {
+          "ja": "８番餃子　3人前（18個）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.018Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "f46c45ba-61a4-4760-8ae3-1946d3862752",
+      "brand_item_id": "e4ee745f-904a-4e46-adb9-bf27029a6c0e",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "f4695d5c-5145-4c44-8343-63a7dbd783e5",
+          "sort_index": 1
+        },
+        {
+          "id": "ed4228dc-056b-465f-bb46-ec674e14a5ab",
+          "sort_index": 2
+        }
+      ],
+      "description": "\"4種の野菜（キャベツ、玉ねぎ、にんじん、もやし）と、チャーシュー、メンマ、「ハチカマ」がのった、人気商品です。\nアレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。\"",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231113/1699844436319",
+      "memo": "北陸",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 810,
+        "tax_rate": 8,
+        "pos_code": "206",
+        "pos_code_case_option_group_item": "206"
+      },
+      "title": {
+        "translation": {
+          "ja": "野菜らーめん　塩"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.023Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "6f8d1abe-258a-40d2-b790-6fce77ed04bf",
+      "brand_item_id": "883379f8-e244-4873-9e25-f21fd97f5544",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "f4695d5c-5145-4c44-8343-63a7dbd783e5",
+          "sort_index": 1
+        },
+        {
+          "id": "ed4228dc-056b-465f-bb46-ec674e14a5ab",
+          "sort_index": 2
+        }
+      ],
+      "description": "特製チャーシューをたっぷり使用したらーめん。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231204/1701666461238",
+      "memo": "北陸",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 1123,
+        "tax_rate": 8,
+        "pos_code": "293",
+        "pos_code_case_option_group_item": "293"
+      },
+      "title": {
+        "translation": {
+          "ja": "野菜ちゃあしゅうめん　醤油"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.029Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "2582a455-cc87-48b6-88e1-828a37d56073",
+      "brand_item_id": "bf466235-b7ac-43d8-9ac1-2d869dd8d492",
+      "can_serve_alone": true,
+      "created_at": "2025-03-31T21:31:05.964Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": "4種の節と散布産昆布の風味と旨味が効いた特製タレを使用し、より風味豊かに仕上げました。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20240416/1713248259852",
+      "is_auth_required": false,
+      "limit_of_purchase": null,
+      "memo": "北陸・児島",
+      "order_method": "TAKE_OUT",
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_end_at": "202509302359",
+      "sales_period_type": "ABSOLUTE",
+      "sales_start_at": "202504010630",
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 712,
+        "tax_rate": 8,
+        "pos_code": "212",
+        "pos_code_case_option_group_item": "212"
+      },
+      "title": {
+        "translation": {
+          "ja": "【春夏限定】ざるらーめん 1玉 "
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.035Z"
+    },
+    {
+      "_id": "08718cf8-2798-48ad-a450-b4fb32bc9ad8",
+      "brand_item_id": "49edb28a-cd67-4334-9505-8fdf025dafe9",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "f4695d5c-5145-4c44-8343-63a7dbd783e5",
+          "sort_index": 1
+        },
+        {
+          "id": "437233e8-1239-4b53-a00c-5d04b427a67b",
+          "sort_index": 2
+        }
+      ],
+      "description": "野菜の量はそのまま、麺が半分の野菜らーめん。4種の野菜（キャベツ、玉ねぎ、にんじん、もやし）と、メンマ、「ハチカマ」がのった、人気商品です。※チャーシューは入っておりません。\nアレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231204/1701666275667",
+      "memo": "北陸",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 734,
+        "tax_rate": 8,
+        "pos_code": "258",
+        "pos_code_case_option_group_item": "258"
+      },
+      "title": {
+        "translation": {
+          "ja": "（麺1/2）小さな野菜らーめん　バター風味"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.040Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "46651ec4-2b77-4d14-b2a6-f6fbfa2e7a99",
+      "brand_item_id": "e1ec6f4f-5181-44b6-85bd-46d66236c3e9",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "70681d5d-78fe-4133-986a-5dc0507bef8a",
+          "sort_index": 1
+        }
+      ],
+      "description": "電子レンジでチンするだけで、お店の味を楽しめます。唐揚げは、ジューシーで柔らかい国産鶏むね肉を使用しています。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20240925/1727231556547",
+      "memo": "北陸・児島",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 980,
+        "tax_rate": 8,
+        "pos_code": "306",
+        "pos_code_case_option_group_item": "306"
+      },
+      "title": {
+        "translation": {
+          "ja": "冷凍 ８番鶏の唐揚げ　1パック（300g）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.046Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "391e4828-b058-4ae5-bf23-0ff30e069166",
+      "brand_item_id": "4db2d040-5ab2-4510-b631-75bc462b5d5f",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": "チャーシューの風味豊かな８番オリジナルの炒飯。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231113/1699845065029",
+      "memo": "北陸・児島\n紅生姜あり：北陸・児島店　\n紅生姜なし：岡山・中京\n（※違いはあるが写真はイメージの為、共通）",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 756,
+        "tax_rate": 8,
+        "pos_code": "128",
+        "pos_code_case_option_group_item": "128"
+      },
+      "title": {
+        "translation": {
+          "ja": "炒飯"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.048Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "0abc38e4-f3e2-4a31-8b1c-fa33ad9c4812",
+      "brand_item_id": "13a6f852-9051-487c-a0b1-221095e00a33",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": "焼き目はパリッと具はジューシー。8番自慢の餃子です。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231113/1699844986326",
+      "memo": "北陸・児島",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 324,
+        "tax_rate": 8,
+        "pos_code": "125",
+        "pos_code_case_option_group_item": "125"
+      },
+      "title": {
+        "translation": {
+          "ja": "８番餃子　1人前（6個）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.053Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "7e2d4bec-26b1-4671-8e0c-3168b18f5fd7",
+      "brand_item_id": "5dd35ff6-6639-4c9b-b8ef-0eb5f73e6185",
+      "can_serve_alone": true,
+      "created_at": "2023-11-23T02:01:46.902Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "70681d5d-78fe-4133-986a-5dc0507bef8a",
+          "sort_index": 1
+        }
+      ],
+      "description": "焼き目はパリッと具はジューシー。８番自慢の餃子です。お店の味をご自宅でも楽しめます。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20240925/1727231503918",
+      "memo": "北陸・児島\n",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 990,
+        "tax_rate": 8,
+        "pos_code": "196",
+        "pos_code_case_option_group_item": "196"
+      },
+      "title": {
+        "translation": {
+          "ja": "冷凍 ８番餃子（30個入り）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.059Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "f772de65-5414-4348-a5c1-f8cfcd89a64e",
+      "brand_item_id": "45b889e3-b7b0-48a6-b0ee-030a70a3ff1d",
+      "can_serve_alone": true,
+      "created_at": "2023-11-23T02:01:46.902Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "f4695d5c-5145-4c44-8343-63a7dbd783e5",
+          "sort_index": 1
+        }
+      ],
+      "description": "特製のたれを太麺に絡ませて食べるスープのないらーめん。肉味噌、メンマ、ねぎ、のり、紅生姜と、「ハチカマ」がのっています。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20240716/1721108751499",
+      "memo": "北陸",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 1090,
+        "tax_rate": 8,
+        "pos_code": "295",
+        "pos_code_case_option_group_item": "295"
+      },
+      "title": {
+        "translation": {
+          "ja": "唐麺　2玉"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.064Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "c6069fab-f24f-4a1e-91f8-323f11483ce1",
+      "brand_item_id": "b0cdf042-5bef-437c-94f9-95ba7bf47919",
+      "can_serve_alone": true,
+      "created_at": "2025-03-31T21:31:05.964Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": "大人から子供まで大好評の8番の海老餃子。ぷりっとした海老と、もちっとした特製皮の食感をお楽しみください。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20240417/1713329070697",
+      "is_auth_required": false,
+      "limit_of_purchase": null,
+      "memo": "北陸・児島",
+      "order_method": "TAKE_OUT",
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_end_at": "202509302359",
+      "sales_period_type": "ABSOLUTE",
+      "sales_start_at": "202504010630",
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 421,
+        "tax_rate": 8,
+        "pos_code": "102",
+        "pos_code_case_option_group_item": "102"
+      },
+      "title": {
+        "translation": {
+          "ja": "【春夏限定】海老餃子　1人前（6個）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.066Z"
+    },
+    {
+      "_id": "7905fe5c-de2f-4518-a71e-76609b8204e2",
+      "brand_item_id": "83ed9b58-2b6f-48b1-a086-af28bd9e8825",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": "ジューシーで柔らかい国産鶏むね肉を使用。大人から子供まで大人気のメニューです。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231123/1700704043272",
+      "memo": "北陸・児島",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 550,
+        "tax_rate": 8,
+        "pos_code": "126",
+        "pos_code_case_option_group_item": "126"
+      },
+      "title": {
+        "translation": {
+          "ja": "鶏の唐揚げ　1人前"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.068Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "d5653e83-c7a9-44bf-8c70-7d5f041a23ba",
+      "brand_item_id": "d8a83afd-ab3e-4f08-bcb2-6e5ed55aa87b",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "f4695d5c-5145-4c44-8343-63a7dbd783e5",
+          "sort_index": 1
+        },
+        {
+          "id": "437233e8-1239-4b53-a00c-5d04b427a67b",
+          "sort_index": 2
+        }
+      ],
+      "description": "\"野菜の量はそのまま、麺が半分の野菜らーめん。4種の野菜（キャベツ、玉ねぎ、にんじん、もやし）と、チャーシュー、メンマ、「ハチカマ」がのった、人気商品です。\nアレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。\"",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231204/1701666218595",
+      "memo": "北陸",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 734,
+        "tax_rate": 8,
+        "pos_code": "255",
+        "pos_code_case_option_group_item": "255"
+      },
+      "title": {
+        "translation": {
+          "ja": "（麺1/2）小さな野菜らーめん　味噌"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.078Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "19dd96cd-67b1-4bfc-b53f-b28da9dcc40e",
+      "brand_item_id": "7ccbce7d-ab03-4919-9376-3cfe114c8974",
+      "can_serve_alone": true,
+      "created_at": "2023-11-23T02:01:46.902Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "f4695d5c-5145-4c44-8343-63a7dbd783e5",
+          "sort_index": 1
+        }
+      ],
+      "description": "特製のたれを太麺に絡ませて食べるスープのないらーめん。肉味噌、メンマ、ねぎ、のり、紅生姜と、「ハチカマ」がのっています。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231113/1699844145386",
+      "memo": "北陸",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 874,
+        "tax_rate": 8,
+        "pos_code": "215",
+        "pos_code_case_option_group_item": "215"
+      },
+      "title": {
+        "translation": {
+          "ja": "唐麺　1玉"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.080Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "4cd2d06f-b431-4364-81f4-f2b38a915919",
+      "brand_item_id": "dc61b7df-196c-4afd-892f-4176a39395cb",
+      "can_serve_alone": true,
+      "created_at": "2025-05-08T21:30:25.429Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "ed4228dc-056b-465f-bb46-ec674e14a5ab",
+          "sort_index": 1
+        },
+        {
+          "id": "f4695d5c-5145-4c44-8343-63a7dbd783e5",
+          "sort_index": 2
+        },
+        {
+          "id": "fd7633a2-c736-4f22-a1ca-a5256828798e",
+          "sort_index": 3
+        }
+      ],
+      "description": "今年の麻辣は、3種の山椒（花椒・青山椒・和山椒）の痺れや華やかな香り、爽やかな柑橘系の香りを加えた香り高さが特徴です。「痺れる（麻）・辛い（辣）」に加え、スパイスの香ばしさや、味噌と野菜の旨味でスープの奥行きを感じられるらーめんに仕上げました。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20240507/1715050827966",
+      "is_auth_required": false,
+      "limit_of_purchase": null,
+      "memo": "北陸",
+      "order_method": "TAKE_OUT",
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_end_at": "202506302359",
+      "sales_period_type": "ABSOLUTE",
+      "sales_start_at": "202505090630",
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 1036,
+        "tax_rate": 8,
+        "pos_code": "287",
+        "pos_code_case_option_group_item": "287"
+      },
+      "title": {
+        "translation": {
+          "ja": "【期間限定】野菜麻辣らーめん"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.083Z"
+    },
+    {
+      "_id": "37ce0166-f238-4270-a272-d2fb89eac70c",
+      "brand_item_id": "1647aa1c-2b8e-4e2b-a578-9e243a4e0954",
+      "can_serve_alone": true,
+      "created_at": "2025-03-31T21:31:05.964Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": "大人から子供まで大好評の8番の海老餃子。ぷりっとした海老と、もちっとした特製皮の食感をお楽しみください。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20240416/1713248559495",
+      "is_auth_required": false,
+      "limit_of_purchase": null,
+      "memo": "北陸・児島",
+      "order_method": "TAKE_OUT",
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_end_at": "202509302359",
+      "sales_period_type": "ABSOLUTE",
+      "sales_start_at": "202504010630",
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 777,
+        "tax_rate": 8,
+        "pos_code": "103",
+        "pos_code_case_option_group_item": "103"
+      },
+      "title": {
+        "translation": {
+          "ja": "【期間限定】海老餃子　2人前（12個）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.086Z"
+    },
+    {
+      "_id": "d2067238-9147-4e94-93d8-7f6fe55ffc40",
+      "brand_item_id": "9c650b6b-3093-4228-ae03-afd98c90b5b3",
+      "can_serve_alone": false,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": null,
+      "image_url": null,
+      "memo": "北陸",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 108,
+        "tax_rate": 8,
+        "pos_code": null,
+        "pos_code_case_option_group_item": "363"
+      },
+      "title": {
+        "translation": {
+          "ja": "バター風味"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.090Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "955a321c-9ec4-4ef8-9555-6cfd5bd14219",
+      "brand_item_id": "f0faf719-c6a8-4e87-b914-b0180b0bb1db",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "f4695d5c-5145-4c44-8343-63a7dbd783e5",
+          "sort_index": 1
+        },
+        {
+          "id": "ed4228dc-056b-465f-bb46-ec674e14a5ab",
+          "sort_index": 2
+        }
+      ],
+      "description": "\"4種の野菜（キャベツ、玉ねぎ、にんじん、もやし）と、チャーシュー、メンマ、「ハチカマ」がのった、人気商品です。\nアレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。\"",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231113/1699844411470",
+      "memo": "北陸",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 810,
+        "tax_rate": 8,
+        "pos_code": "207",
+        "pos_code_case_option_group_item": "207"
+      },
+      "title": {
+        "translation": {
+          "ja": "野菜らーめん　醤油"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.099Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "e30c9048-2de7-4109-822a-2167ca7b1693",
+      "brand_item_id": "7a5ed15a-dba1-4a33-8810-f1c14d251a85",
+      "can_serve_alone": true,
+      "created_at": "2025-01-15T02:08:24.338Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": "8番自慢の餃子と、ジューシーな唐揚げのセットです。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。\n",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231113/1699844044253",
+      "is_auth_required": false,
+      "limit_of_purchase": null,
+      "memo": "北陸",
+      "order_method": "TAKE_OUT",
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_end_at": null,
+      "sales_period_type": "NONE",
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 831,
+        "tax_rate": 8,
+        "pos_code": "271",
+        "pos_code_case_option_group_item": "271"
+      },
+      "title": {
+        "translation": {
+          "ja": "点心セット（各1人前）餃子・唐揚げ"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.101Z"
+    },
+    {
+      "_id": "34c797e4-66d1-40f2-9425-9c8b7e918dcb",
+      "brand_item_id": "903f8fe8-e341-4309-abad-7e31c580fbb4",
+      "can_serve_alone": true,
+      "created_at": "2025-05-08T21:30:25.429Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "437233e8-1239-4b53-a00c-5d04b427a67b",
+          "sort_index": 1
+        },
+        {
+          "id": "f4695d5c-5145-4c44-8343-63a7dbd783e5",
+          "sort_index": 2
+        },
+        {
+          "id": "fd7633a2-c736-4f22-a1ca-a5256828798e",
+          "sort_index": 3
+        }
+      ],
+      "description": "今年の麻辣は、3種の山椒（花椒・青山椒・和山椒）の痺れや華やかな香り、爽やかな柑橘系の香りを加えた香り高さが特徴です。「痺れる（麻）・辛い（辣）」に加え、スパイスの香ばしさや、味噌と野菜の旨味でスープの奥行きを感じられるらーめんに仕上げました。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。\n",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20250501/1746077320991",
+      "is_auth_required": false,
+      "limit_of_purchase": null,
+      "memo": "北陸",
+      "order_method": "TAKE_OUT",
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_end_at": "202506302359",
+      "sales_period_type": "ABSOLUTE",
+      "sales_start_at": "202505090630",
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 982,
+        "tax_rate": 8,
+        "pos_code": "351",
+        "pos_code_case_option_group_item": "351"
+      },
+      "title": {
+        "translation": {
+          "ja": "【期間限定】小さな野菜麻辣らーめん"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.104Z"
+    },
+    {
+      "_id": "e4bf3302-2275-45d4-a75f-188edc5f5823",
+      "brand_item_id": "06e2cea2-660c-42d2-9add-2636f083d52d",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "70681d5d-78fe-4133-986a-5dc0507bef8a",
+          "sort_index": 1
+        }
+      ],
+      "description": "パリッと具だくさんの春巻きセットです。お店の味をご自宅でも楽しめます。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20240925/1727231572801",
+      "memo": "北陸・児島",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 750,
+        "tax_rate": 8,
+        "pos_code": "305",
+        "pos_code_case_option_group_item": "305"
+      },
+      "title": {
+        "translation": {
+          "ja": "冷凍 ８番春巻き（6本入り）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.107Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "d4189a30-c1d8-4af1-b62c-2d1de369607c",
+      "brand_item_id": "cdd56dde-1d32-49d9-b849-699bda0e8bf1",
+      "can_serve_alone": false,
+      "created_at": "2024-10-31T21:30:25.804Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": null,
+      "image_url": null,
+      "is_auth_required": false,
+      "memo": "北陸・児島",
+      "order_method": "TAKE_OUT",
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_end_at": null,
+      "sales_period_type": "NONE",
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 110,
+        "tax_rate": 10,
+        "pos_code": null,
+        "pos_code_case_option_group_item": "310"
+      },
+      "title": {
+        "translation": {
+          "ja": "保冷バッグ"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.057Z",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "12b86cdb-eb0b-4f33-8014-f10ca20c1747",
+      "brand_item_id": "a421dd24-fee5-4a24-bad1-e7a28469212d",
+      "can_serve_alone": true,
+      "created_at": "2024-12-26T01:29:36.454Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "f4695d5c-5145-4c44-8343-63a7dbd783e5",
+          "sort_index": 1
+        }
+      ],
+      "description": "麺は半分、醤油味。小学生以下のお子さま限定。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231113/1699844203111",
+      "is_auth_required": false,
+      "limit_of_purchase": null,
+      "memo": "北陸",
+      "order_method": "TAKE_OUT",
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_end_at": null,
+      "sales_period_type": "NONE",
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 464,
+        "tax_rate": 8,
+        "pos_code": "346",
+        "pos_code_case_option_group_item": "346"
+      },
+      "title": {
+        "translation": {
+          "ja": "お子様らーめん（ジュース付き）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.960Z"
+    },
+    {
+      "_id": "834fae37-4c2c-42fc-b08c-5b8b3ed09daf",
+      "brand_item_id": "1814f871-9b6d-40fc-8cd9-1a1df583bd99",
+      "can_serve_alone": true,
+      "created_at": "2024-12-26T01:29:36.454Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "f4695d5c-5145-4c44-8343-63a7dbd783e5",
+          "sort_index": 1
+        }
+      ],
+      "description": "麺は半分、醤油味。小学生以下のお子さま限定。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20240117/1705442190515",
+      "is_auth_required": false,
+      "limit_of_purchase": null,
+      "memo": "北陸",
+      "order_method": "TAKE_OUT",
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_end_at": null,
+      "sales_period_type": "NONE",
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 572,
+        "tax_rate": 8,
+        "pos_code": "347",
+        "pos_code_case_option_group_item": "347"
+      },
+      "title": {
+        "translation": {
+          "ja": "お子様らーめんセット（ジュース・ポテト付き）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.919Z"
+    },
+    {
+      "_id": "e6f4b658-487c-4dd0-8c7c-ca99f31f215d",
+      "brand_item_id": "c6a262a3-4f03-4812-93a9-e56af2b5e2fe",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": null,
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231113/1699844799059",
+      "memo": "北陸・児島",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 21,
+        "tax_rate": 8,
+        "pos_code": "162",
+        "pos_code_case_option_group_item": "162"
+      },
+      "title": {
+        "translation": {
+          "ja": "餃子のタレ（小袋）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.075Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "3a66bf2c-30c0-4351-b0e2-6f5553bd575e",
+      "brand_item_id": "58706aee-ca95-4091-87c1-263f5e6b0652",
+      "can_serve_alone": false,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": null,
+      "image_url": null,
+      "memo": "北陸・児島",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 108,
+        "tax_rate": 8,
+        "pos_code": null,
+        "pos_code_case_option_group_item": "365"
+      },
+      "title": {
+        "translation": {
+          "ja": "コーン"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.937Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "837c3474-5efc-4878-8f2b-0faff80ab8a0",
+      "brand_item_id": "4f862555-6f9e-4876-9d5c-c9c2aacfc648",
+      "can_serve_alone": true,
+      "created_at": "2025-04-20T21:31:09.538Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "821bd6a7-20a7-413e-892b-c4e61090472c",
+          "sort_index": 1
+        }
+      ],
+      "description": "レモン果汁の爽やかな酸味が効いています。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20240416/1713248418053",
+      "is_auth_required": false,
+      "limit_of_purchase": null,
+      "memo": "北陸・児島",
+      "order_method": "TAKE_OUT",
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_end_at": "202509302359",
+      "sales_period_type": "ABSOLUTE",
+      "sales_start_at": "202504210630",
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 1112,
+        "tax_rate": 8,
+        "pos_code": "389",
+        "pos_code_case_option_group_item": "389"
+      },
+      "title": {
+        "translation": {
+          "ja": "【春夏限定】冷めん 2玉（マヨネーズ付き）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.043Z"
+    },
+    {
+      "_id": "ac1b177e-1e81-4df9-b398-0e6adbc2b17d",
+      "brand_item_id": "d90106ef-a1f4-45d5-8159-2297032f4fb9",
+      "can_serve_alone": false,
+      "created_at": "2024-10-31T21:30:25.804Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": null,
+      "image_url": null,
+      "is_auth_required": false,
+      "memo": "北陸・児島",
+      "order_method": "TAKE_OUT",
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_end_at": null,
+      "sales_period_type": "NONE",
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 55,
+        "tax_rate": 10,
+        "pos_code": null,
+        "pos_code_case_option_group_item": "197"
+      },
+      "title": {
+        "translation": {
+          "ja": "保冷剤"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.088Z",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "3d6696ca-19b5-41b6-90e9-41e18362d79d",
+      "brand_item_id": "9abc2dee-fe04-4918-a345-baeaa566fff8",
+      "can_serve_alone": false,
+      "created_at": "2025-05-08T21:30:25.429Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": null,
+      "image_url": null,
+      "is_auth_required": false,
+      "limit_of_purchase": null,
+      "memo": "北陸",
+      "order_method": "TAKE_OUT",
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_end_at": "202506302359",
+      "sales_period_type": "ABSOLUTE",
+      "sales_start_at": "202505090630",
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 64,
+        "tax_rate": 8,
+        "pos_code": null,
+        "pos_code_case_option_group_item": "374"
+      },
+      "title": {
+        "translation": {
+          "ja": "シビ増し（山椒の香りの麻辣オイル）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.020Z"
+    },
+    {
+      "_id": "677a8d5e-8488-4d42-b86b-2020c10be46d",
+      "brand_item_id": "27e306ec-40b4-46d6-9b7f-152022cd2041",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": "チャーシューの風味豊かな８番オリジナルの炒飯。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231204/1701666588452",
+      "memo": "北陸・児島\n紅生姜あり：北陸・児島店　\n紅生姜なし：岡山・中京\n（※違いはあるが写真はイメージの為、共通）共通）",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 1101,
+        "tax_rate": 8,
+        "pos_code": "134",
+        "pos_code_case_option_group_item": "134"
+      },
+      "title": {
+        "translation": {
+          "ja": "炒飯　大"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.032Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "ba628921-a5e2-4090-86a0-d3ae1b2b8589",
+      "brand_item_id": "35ce755d-2e9c-41c3-aa8a-2aa4cf695efb",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": "チャーシューの風味豊かな８番オリジナルの炒飯。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231130/1701321079995",
+      "memo": "北陸・児島\n紅生姜あり：北陸・児島店　\n紅生姜なし：岡山・中京\n（※違いはあるが写真はイメージの為、共通）",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 399,
+        "tax_rate": 8,
+        "pos_code": "270",
+        "pos_code_case_option_group_item": "270"
+      },
+      "title": {
+        "translation": {
+          "ja": "ミニ炒飯"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.093Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "cb38d0cc-9d15-4e11-9f94-64adc985d0cf",
+      "brand_item_id": "236db8a3-4e83-4912-95fa-4d51c4a0520b",
+      "can_serve_alone": true,
+      "created_at": "2025-01-15T02:08:24.337Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": "この量がちょうどいい！お子様にもオススメな「唐揚げ」と「ミニ炒飯」のセットです （唐揚げ2個・ミニ炒飯）。アレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231204/1701666675274",
+      "is_auth_required": false,
+      "limit_of_purchase": null,
+      "memo": "北陸",
+      "order_method": "TAKE_OUT",
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_end_at": null,
+      "sales_period_type": "NONE",
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 637,
+        "tax_rate": 8,
+        "pos_code": "269",
+        "pos_code_case_option_group_item": "269"
+      },
+      "title": {
+        "translation": {
+          "ja": "小さな唐揚げ・炒飯（唐揚げ2個・ミニ炒飯）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.971Z"
+    },
+    {
+      "_id": "5bd34d01-4aed-4237-89b4-8c3bf7ab70f8",
+      "brand_item_id": "f73864ff-0bb7-41e9-974c-1c737ad4da85",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "f4695d5c-5145-4c44-8343-63a7dbd783e5",
+          "sort_index": 1
+        },
+        {
+          "id": "ed4228dc-056b-465f-bb46-ec674e14a5ab",
+          "sort_index": 2
+        }
+      ],
+      "description": "\"コーンの甘みとバター風味の香りがコクをプラス。\nアレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。\"",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231204/1701666523775",
+      "memo": "北陸",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 1026,
+        "tax_rate": 8,
+        "pos_code": "279",
+        "pos_code_case_option_group_item": "279"
+      },
+      "title": {
+        "translation": {
+          "ja": "野菜コーンバター風味らーめん　醤油"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.984Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "9a762cf1-2bd7-48ad-924c-d4762eefb8b5",
+      "brand_item_id": "8394664f-1a80-4fee-bf68-172f4caabfe9",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [
+        {
+          "id": "f4695d5c-5145-4c44-8343-63a7dbd783e5",
+          "sort_index": 1
+        },
+        {
+          "id": "437233e8-1239-4b53-a00c-5d04b427a67b",
+          "sort_index": 2
+        }
+      ],
+      "description": "野菜の量はそのまま、麺が半分の野菜らーめん。4種の野菜（キャベツ、玉ねぎ、にんじん、もやし）と、チャーシュー、メンマ、「ハチカマ」がのった、人気商品です。\nアレルギー・成分情報は公式サイトをご確認ください（地域をお選びください）。",
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231204/1701666326868",
+      "memo": "北陸",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 734,
+        "tax_rate": 8,
+        "pos_code": "257",
+        "pos_code_case_option_group_item": "257"
+      },
+      "title": {
+        "translation": {
+          "ja": "（麺1/2）小さな野菜らーめん　醤油"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.096Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "fd964dc7-44ff-4a06-807d-297af75a356a",
+      "brand_item_id": "6a29eb1b-bacc-448d-918b-0e5533530f32",
+      "can_serve_alone": true,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": null,
+      "image_url": "https://d7xmxlpajywgb.cloudfront.net/20231113/1699844592637",
+      "memo": "北陸・中京・児島",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 680,
+        "tax_rate": 8,
+        "pos_code": "309",
+        "pos_code_case_option_group_item": "309"
+      },
+      "title": {
+        "translation": {
+          "ja": "８番辣油（160g）"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:24.050Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    },
+    {
+      "_id": "cf62a1ea-9eea-4e65-83ba-1a2a7b19bd24",
+      "brand_item_id": "7009cd60-6cc8-426f-883a-84dcdb003835",
+      "can_serve_alone": false,
+      "created_at": "2023-11-13T09:40:00.109Z",
+      "delivery_store_id": "cef1d889-d458-4c7e-9b79-38693f9225fc",
+      "delivery_store_option_group_sort_objects": [],
+      "description": null,
+      "image_url": null,
+      "memo": "北陸・児島",
+      "sales_end_at": null,
+      "sales_start_at": null,
+      "sales_state": "AVAILABLE",
+      "takeout": {
+        "price": 108,
+        "tax_rate": 8,
+        "pos_code": null,
+        "pos_code_case_option_group_item": "364"
+      },
+      "title": {
+        "translation": {
+          "ja": "ねぎ"
+        }
+      },
+      "updated_at": "2025-05-22T21:31:23.915Z",
+      "order_method": "TAKE_OUT",
+      "is_auth_required": false,
+      "relative_sales_end_at": 0,
+      "relative_sales_start_at": 0,
+      "sales_period_type": "NONE",
+      "limit_of_purchase": null
+    }
+  ]

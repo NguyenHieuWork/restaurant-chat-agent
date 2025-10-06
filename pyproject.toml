@@ -1,0 +1,37 @@
+[project]
+name = "camel-ai-call-backend-python"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "livekit-plugins-openai>=0.7.0",
+    "livekit-plugins-deepgram>=0.6.0",
+    "livekit-plugins-silero>=0.6.0",
+    "python-dotenv>=1.0.0",
+    "livekit-agents[openai,silero,google]>=1.1.7",
+    "livekit-plugins-noise-cancellation~=0.2",
+    "click",
+    "boto3>=1.38.23,<1.38.28",
+    "pydantic>=2.11.5",
+    "aioboto3>=15.0.0",
+    "pydantic-settings>=2.10.1",
+    "pyyaml>=6.0.2",
+]
+
+[dependency-groups]
+dev = [
+    "livekit-agents>=1.1.7",
+    "pytest>=8.4.0",
+    "pytest-asyncio>=1.0.0",
+    "ruff>=0.11.13",
+    "trio>=0.30.0",
+    "ty>=0.0.1a8",
+]
+
+[tool.ruff.lint]
+select = ["C4", "E", "F", "I", "PERF", "UP"]
+ignore = ["PERF203"]
+
+[tool.ruff]
+line-length = 120
